@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resources | Campus Compass</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<header><div class="container header-row"><a class="logo" href="index.html">Campus Compass</a><button id="menu-button" type="button">Menu</button><nav id="main-nav"><a href="index.html">Home</a><a href="academics.html">Academics</a><a href="campus.html">Campus Life</a><a href="resources.html">Resources</a></nav></div></header>
+<main class="container">
+<section class="page-title"><h1>Useful Resources</h1><p>Use trusted resources to support your learning and university experience.</p></section>
+<section class="content-box"><h2>Helpful websites</h2><ul><li><a href="https://www.ubt.edu.sa/" target="_blank" rel="noopener noreferrer">University of Business and Technology</a> for official university information.</li><li><a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">W3Schools</a> for HTML, CSS and JavaScript tutorials.</li><li><a href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">W3C HTML Validator</a> to check HTML.</li></ul></section>
+<section class="content-box"><h2>Weekly study planner</h2><p>Complete the form to create a simple plan. This is a front-end demonstration only. Information is not saved or sent.</p>
+<form id="planner-form">
+  <label for="student-goal">Main goal this week</label><input id="student-goal" name="student-goal" type="text" required>
+  <fieldset><legend>What do you want to focus on?</legend><label><input type="radio" name="focus" value="Assignments" required> Assignments</label><label><input type="radio" name="focus" value="Revision"> Revision</label></fieldset>
+  <label class="check-label"><input type="checkbox" id="break-check"> I will include study breaks</label>
+  <button class="button" type="submit">Create my plan</button>
+  <p id="plan-result" aria-live="polite">Your plan will appear here.</p>
+</form></section>
+</main>
+<footer><div class="container"><p>Campus Compass | SE310 Multimedia and Web Design</p><p>Student project. Confirm official university information through UBT channels.</p></div></footer>
+</body>
+</html>
